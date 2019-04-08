@@ -6,6 +6,15 @@
 
 ---
 
+# JET ID
+
+- For 2017, jet tight ID is recommended. As its > 99% efficient everywhere.
+
+## Reference
+1. [JET ID: 2017](https://twiki.cern.ch/twiki/bin/view/CMS/JetID13TeVRun2017)
+2. [JET ID: 2016](https://twiki.cern.ch/twiki/bin/view/CMS/JetID13TeVRun2016)
+
+
 # VBF Jets
 
 - [JET-MET main twiki](https://twiki.cern.ch/twiki/bin/view/CMS/JetMET)
