@@ -13,6 +13,7 @@
 
 ## CMS Official Recommendation
 
+- [Trigger Efficiency scale factor (HLT_IsoTkMu27_v or HLT_IsoMu27_v)](https://twiki.cern.ch/twiki/bin/viewauth/CMS/MuonReferenceEffs2017#Scale_Factors_with_statistical_e)
 - [https://twiki.cern.ch/twiki/bin/view/CMS/SWGuideMuonIdRun2#Muon_Identification](https://twiki.cern.ch/twiki/bin/view/CMS/SWGuideMuonIdRun2#Muon_Identification)
 - 
 

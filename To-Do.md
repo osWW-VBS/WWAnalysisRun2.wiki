@@ -15,12 +15,16 @@
 - [x] ID & ISO loose, tight, medium and veto
 - [x] ID, ISO, & GSF scale factor
 - [ ] Trigger efficiency scale factor
+- [ ] Update high pT effect for 2017
+- [ ] Propagate up/down due to high pT effect for 2017
 
 ## Muons
 
 - [x] ID & ISO loose, tight
 - [ ] ID, ISO, 
 - [ ] trigger efficiency scale factor
+- [ ] Update high pT effect for 2017
+- [ ] Propagate up/down due to high pT effect for 2017
 
 ## AK4 jets
 
