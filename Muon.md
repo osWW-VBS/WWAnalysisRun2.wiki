@@ -17,7 +17,6 @@
 - [https://twiki.cern.ch/twiki/bin/view/CMS/SWGuideMuonIdRun2#Muon_Identification](https://twiki.cern.ch/twiki/bin/view/CMS/SWGuideMuonIdRun2#Muon_Identification)
 - 
 
-
 ## Code implementation
 
 ### Muon ID

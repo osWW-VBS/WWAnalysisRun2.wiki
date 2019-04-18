@@ -36,4 +36,3 @@
 - [ ] W-tagging Scale factor
 - [ ] Tau21 recommendations
 - [ ] Tau21 systematics
-

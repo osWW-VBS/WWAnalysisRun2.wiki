@@ -30,6 +30,6 @@
 
 # b-jets
 
+- Loose, medium, tight operating points are defined as the values of the discriminator cut for which the rate for misidentifying a light jet as a b jet is 10%, 1%, and 0.1%, respectively. [ref: CMS DP-2018/033](https://cds.cern.ch/record/2627468/files/DP2018_033.pdf)
 - [https://twiki.cern.ch/twiki/bin/viewauth/CMS/BtagRecommendation#Recommendation_for_13_TeV_Data](https://twiki.cern.ch/twiki/bin/viewauth/CMS/BtagRecommendation#Recommendation_for_13_TeV_Data)
 - [CMS B-Tagging and Vertexing Public Results](https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsBTV)
-
