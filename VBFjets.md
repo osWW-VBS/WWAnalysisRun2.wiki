@@ -31,4 +31,5 @@
 # b-jets
 
 - [https://twiki.cern.ch/twiki/bin/viewauth/CMS/BtagRecommendation#Recommendation_for_13_TeV_Data](https://twiki.cern.ch/twiki/bin/viewauth/CMS/BtagRecommendation#Recommendation_for_13_TeV_Data)
+- [CMS B-Tagging and Vertexing Public Results](https://twiki.cern.ch/twiki/bin/view/CMSPublic/PhysicsResultsBTV)
 
