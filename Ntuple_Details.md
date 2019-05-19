@@ -25,8 +25,8 @@ Path: `/eos/uscms/store/user/lpcbacon/`
     + **Update brief summary**: Running 2017 data first time. Without adding ID, ISO, trigger values.
     + **Data**: 2017 (Muons only)
     + **Luminosity**: 41.53 /fb
-    + **GitHub Link**: [here](https://github.com/ram1123/WWAnalysisRun2/commit/90af2a54d9e49962ebce88285e137be6a12bba7a)
-    + **LPC path**: `/eos/uscms/store/user/rasharma/SecondStep/Run_2017/Frameworkupdate/WWTree_2019_04_05_07h46/`
+    + **GitHub Link**: [here](https://github.com/ram1123/WWAnalysisRun2/commit/3f5e36fdf0499a0656922ac1a3051ba79fb61efe)
+    + **LPC path**: `/eos/uscms/store/user/rasharma/SecondStep/Run_2017/Frameworkupdate/WWTree_2019_04_23_05h21/`
     + **Lxplus path**: ---
     + **Control Plots**: ---
     + **Background Estimation Root Files**: ---

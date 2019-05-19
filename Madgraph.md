@@ -29,3 +29,8 @@
 1. How to generate polarized samples: [link](https://github.com/cms-sw/genproductions/blob/8e1725388083b6fe25b84bf238950f73f932fcbb/bin/MadGraph5_aMCatNLO/cards/production/13TeV/WpWm_POL/README.txt)
 
 ## Other Samples
+
+
+# Useful links
+
+1. CMS repo for models: [link](https://cms-project-generators.web.cern.ch/cms-project-generators/)
