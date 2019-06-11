@@ -8,6 +8,8 @@
 
 # Pile-up
 
+https://twiki.cern.ch/twiki/bin/view/CMS/PileupJSONFileforData
+
 ## POG Recipes for Moriond 2017
 
 * Pile-up reweighting xsec = 69.2mb
