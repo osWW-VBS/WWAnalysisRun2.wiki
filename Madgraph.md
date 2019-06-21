@@ -6,7 +6,6 @@
     + [Other Samples](#other-samples)
 
 ---
-
 # MadGraph Cards
 
 1. 2016 MC: [link](https://github.com/cms-sw/genproductions/tree/pre2017/bin/MadGraph5_aMCatNLO/cards/production/13TeV/VBS/VVjj_semileptonic)
@@ -34,3 +33,5 @@
 # Useful links
 
 1. CMS repo for models: [link](https://cms-project-generators.web.cern.ch/cms-project-generators/)
+2. CITING GENERATOR TOOLS: [link](https://twiki.cern.ch/twiki/bin/view/CMS/CitationsForGenerators)
+
